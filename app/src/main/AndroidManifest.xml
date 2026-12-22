@@ -6,17 +6,15 @@
 
     <application
         android:label="SIMFaker"
-
         android:allowBackup="false"
-        android:supportsRtl="true"
-        
+        android:supportsRtl="true">
 
         <meta-data
             android:name="xposedmodule"
             android:value="true" />
         <meta-data
             android:name="xposeddescription"
-            android:value="SIM Bypass Tool for PhonePe/Paytm" />
+            android:value="SIM Bypass Tool for PhonePay/Paytm" />
         <meta-data
             android:name="xposedminversion"
             android:value="82" />
