@@ -6,10 +6,10 @@
 
     <application
         android:label="SIMFaker"
-        android:icon="@mipmap/ic_launcher"
+
         android:allowBackup="false"
         android:supportsRtl="true"
-        android:theme="@style/Theme.SIMFaker">
+        
 
         <meta-data
             android:name="xposedmodule"
